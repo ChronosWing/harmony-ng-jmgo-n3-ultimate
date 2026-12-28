@@ -1,0 +1,10 @@
+/build/
+/host-build/
+/dist/
+/deps/dropbear-2026.94/
+/toolchain.tar.xz
+/mips32--*/
+__pycache__/
+*.key
+.env
+secrets.h
