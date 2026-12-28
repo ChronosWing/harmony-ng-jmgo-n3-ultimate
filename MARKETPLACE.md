@@ -43,7 +43,7 @@ This is a draft submission, not acceptance into the official marketplace.
 
 ## Prepared patch
 
-[](marketplace/jmgo-n3-ultimate-upstream-candidate.patch)
+[`jmgo-n3-ultimate-upstream-candidate.patch`](marketplace/jmgo-n3-ultimate-upstream-candidate.patch)
 is a binary-inclusive Git format-patch against the pinned upstream revision.
 Apply it on a separate branch of your fork at that revision:
 
@@ -52,7 +52,7 @@ git switch -c add-jmgo-n3-ultimate 8b54e16297a575ea9d3ea359c8067c84a572dabc
 git am /path/to/jmgo-n3-ultimate-upstream-candidate.patch
 ```
 
-The candidate passed  against the pinned revision, shell
+The candidate passed `git apply --check` against the pinned revision, shell
 syntax checks, the upstream Hub build script with only this plugin selected,
 and archive checks (all declared files, byte content and executable binaries).
 The rebuilt candidate binaries match the committed versions. Full upstream
