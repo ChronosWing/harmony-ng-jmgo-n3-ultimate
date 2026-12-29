@@ -1,6 +1,6 @@
 # Official marketplace submission — JMGO N3 Ultimate
 
-Draft for review; no upstream PR submitted. Independent marketplace catalog:
+Official submission opened: [Harmony-NG/harmony-ng-plugins#126](https://github.com/Harmony-NG/harmony-ng-plugins/pull/126) for v0.1.3. Awaiting upstream CI and maintainer review. Independent marketplace catalog:
 `repository.json` in this repository.
 
 Target upstream: [Harmony-NG/harmony-ng-plugins](https://github.com/Harmony-NG/harmony-ng-plugins).
@@ -39,9 +39,9 @@ See TEST-RESULTS.md for exact hardware and simulator evidence.
 - Confirm upstream maintainers accept the platform limitation and packaging.
 - No unsupported hardware state feedback or success acknowledgement is claimed.
 
-This is a draft submission, not acceptance into the official marketplace.
+The PR has been submitted; this is not acceptance into the official marketplace.
 
-## Prepared patch
+## Historical initial candidate patch (superseded by the PR)
 
 [`jmgo-n3-ultimate-upstream-candidate.patch`](marketplace/jmgo-n3-ultimate-upstream-candidate.patch)
 is a binary-inclusive Git format-patch against the pinned upstream revision.
@@ -56,5 +56,4 @@ The candidate passed `git apply --check` against the pinned revision, shell
 syntax checks, the upstream Hub build script with only this plugin selected,
 and archive checks (all declared files, byte content and executable binaries).
 The rebuilt candidate binaries match the committed versions. Full upstream
-CI has not run, and the candidate is not yet an upstream pull request.
-Review the outstanding items above first.
+CI had not run at the time of the initial patch. The current submission is the linked upstream pull request against upstream main at ba3c1c2; use its branch for review.
