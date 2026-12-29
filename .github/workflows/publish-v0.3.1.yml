@@ -1,0 +1,21 @@
+name: Publish verified JMGO v0.3.1 release
+on:
+  push:
+    branches: ['release/v0.3.1']
+    paths: ['.github/workflows/publish-v0.3.1.yml', 'release-assets/**']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify and publish the tested artifacts
+        working-directory: release-assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          sha256sum -c SHA256SUMS.txt
+          gh release create v0.3.1 --target b142980f0ce7dcd572abd98872f8b4d7695552b4 --title 'JMGO N3 Ultimate v0.3.1' --notes-file RELEASE-NOTES.md jmgo-n3-ultimate-plugin-0.3.1-v4-time64.tar.gz jmgo-n3-ultimate-source-0.3.1.zip SHA256SUMS.txt
